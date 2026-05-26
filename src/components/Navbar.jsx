@@ -24,7 +24,7 @@ function Navbar() {
         <ul className="hidden md:flex gap-8 font-semibold">
           {navItems.map((item, index) => (
             <li key={index}>
-              <a href={item.link} className="hover:text-red-500 transition">
+              <a href={item.link} className="text-white hover:text-red-500 transition">
                 {item.name}
               </a>
             </li>
